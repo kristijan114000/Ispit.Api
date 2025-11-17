@@ -1,0 +1,6 @@
+@Ispit.APi_HostAddress = http://localhost:5143
+
+GET {{Ispit.APi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
